@@ -94,15 +94,13 @@ The dotsAllDOutObjects superclass defines a uniform interface for objects that s
 
 The dotsAllDOutObjects interface could be re-implemented, using different devices. This would allow the same Snow Dots code to use whatever device was available.
 
-You'll also need mexHID() to communicate with the 1208FS device: svn checkout http://snow-dots.googlecode.com/svn/trunk/mex/mexHID mex-hid
+You'll also need mexHID() to communicate with the 1208FS device.
 
 Analog Inputs
 
 The AInScan1208FS class is a utility for doing analog input scanning with the 1208FS device from Measurement Computing. The class handles a lot of low-level bookkeeping and data formatting details, and should make it easier to work with the 1208FS device.
 
-AInScan1208FS might be useful on its own. You can check it out here: svn checkout http://snow-dots.googlecode.com/svn/trunk/utilities/measurementComputing/ analog-inputs
-
-You'll also need mexHID() to communicate with the 1208FS device: svn checkout http://snow-dots.googlecode.com/svn/trunk/mex/mexHID mex-hid
+You'll also need mexHID() to communicate with the 1208FS device.
 
 ## Miscellaneous
 
