@@ -84,8 +84,6 @@ mxGram() supports several basic Matlab data types: * double 2D matrices * char 2
 
 mxGram() does not support objects. It also does not support very large variables, since serialized data are intended to be send in a single UDP datagram.
 
-mxGram() might be useful on its own. You can check it out here: svn checkout http://snow-dots.googlecode.com/svn/trunk/mex/mxGram mx-gram
-
 Note: mxGram() assumes that sender and receive encode double values in the same standard 8-byte format. This seems to be true for OS X, Windows, and Linux.
 
 ## Digital Outputs
