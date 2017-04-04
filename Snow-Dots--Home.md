@@ -9,7 +9,7 @@ Client-server behaviors are based on ensembles, which group together related obj
 
 Client-server communicate via Ethernet and the UDP protocol. The class dotsTheMessenger handles communication details.
 
-Drawables
+## Drawables
 
 The dotsDrawable superclass defines a uniform interface for objects that draw graphics. Several subclasses implement the interface to draw things like lines or images. Users can also create custom drawable subclasses.
 
