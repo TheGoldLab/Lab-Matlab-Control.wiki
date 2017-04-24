@@ -8,7 +8,7 @@ While there are many elements of each that need to be used to develop a fully fu
 
 The start of this tutorial will primarily focus on using various aspects of Snow Dots, with some simple elements from Tower of Psych used to organize the presentation.
 
-To begin we will use the DemoDrawableText.m file located in the demo folder of Snow Dots.
+To begin we will use a slightly modified version of the DemoDrawableText.m file located in the demo folder of Snow Dots. You should copy and paste the code in the footer of this page into a new file and run that to follow along. 
 
 The first block is simple establishing the function name with one input argument. In this example the delay argument is the amount of time the experiment will pause while the text is on screen.
 ```
