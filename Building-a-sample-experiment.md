@@ -12,9 +12,6 @@ To begin we will use the DemoDrawableText.m file located in the demo folder of S
 
 The first block is simple establishing the function name with one input argument. In this example the delay argument is the amount of time the experiment will pause while the text is on screen.
 ```
-% Demonstrate drawing strings of text, allow visual inspection.
-%
-% @ingroup dotsDemos
 function demoDrawableText(delay)
 ```
 If no argument is given when the function is called, the delay will default to 2 seconds.
@@ -25,13 +22,11 @@ end
 ```
 When using a Snow Dots class you must first create an object and assign it to a Snow Dots class that exists. We will now create two drawable text objects and then input some property values. 
 ```
-% create a text object
 tx = dotsDrawableText();
 tx2 = dotsDrawableText();
 ```
 When creating an object, assigning property values works like a structure in Matlab. The property values for different Snow Dots classes are defined in the Properties section of their respective Matlab files.  In the next block we are simply passing along to Matlab what we want the two text strings to say and what color we want them to be.
 ```
-% draw the text object with an arbitrary string and settings
 tx.string = 'Juniper juice';
 tx2.string = 'hello';
 tx.color = [0 128 64];
@@ -39,7 +34,6 @@ tx2.color = [250 25 250];
 ```
 In order for Snow Dots to present anything on screen a drawing window must be open.  The block below is simply opening up a blank screen for Snow Dots to 'draw' on.  This relies on a method within dotsTheScreen to do so. There are more details and options for setting up the Screen, but for now the default configuration should suffice. The first line is simply opening a black drawing window.
 ```
-% get a drawing window
 dotsTheScreen.openWindow();
 ```
 
