@@ -64,4 +64,6 @@ dotsDrawable.drawFrame({tx tx2});
 pause(delay);
 ```
 This final block is simply closing the drawing window. If you accidentally run a script without a call to close the screen or it crashes but doesn't exit the drawing window you can type in the below code to exit out. mglClose() will also work.
+```
 dotsTheScreen.closeWindow();
+```
