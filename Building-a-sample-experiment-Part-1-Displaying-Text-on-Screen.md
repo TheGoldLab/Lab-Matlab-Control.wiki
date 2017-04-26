@@ -10,7 +10,7 @@ The start of this tutorial will primarily focus on using various aspects of Snow
 
 To begin we will use a slightly modified version of the [demoDrawableText.m](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/drawable/demoDrawableText.m) file located in the demo folder of Snow Dots. You should copy and paste the code at the bottom of this page into a new file and run that to follow along. 
 
-The first block is simple establishing the function name with one input argument. In this example the delay argument is the amount of time the experiment will pause while the text is on screen.
+The first block is establishing the function name with one input argument. In this example the delay argument is the amount of time the experiment will pause while the text is on screen.
 ```
 function demoDrawableText(delay)
 ```
