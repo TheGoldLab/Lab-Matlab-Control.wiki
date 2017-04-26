@@ -65,7 +65,7 @@ dotsTheScreen.closeWindow();
 
 ***
 ```
-function demoDrawableText(delay)
+function moddedDrawableText(delay)
 
 if nargin < 1
 delay = 2;
