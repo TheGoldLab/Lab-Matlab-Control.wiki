@@ -1,3 +1,4 @@
+_Copy and pasted from old Google Code homepage, originally written by Ben Heasley_
 # Introduction
 This page serves as a brief introduction to some of the benefits of using Snow Dots for your project.
 
@@ -69,8 +70,6 @@ Note: as of Version 1, mexHID() is only implemented for OS X, 10.5 or later. But
 ## mexUDP() Mex Function
 
 Snow Dots provides a C-language Mex function for working with network sockets. These are based on the IP and UDP protocols, so they're good for sending short messages without a lot of overhead.
-
-mexUDP() might be useful on its own. You can check it out here: svn checkout http://snow-dots.googlecode.com/svn/trunk/mex/mexUDP mex-udp
 
 Note: mexUDP() is based on Berkeley Sockets, so it's is easy to build it on platforms like OS X and Linux. It should be possible to build mexUDP() on Windows, but it would take a little work.
 
