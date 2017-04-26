@@ -12,7 +12,7 @@ To begin we will use a slightly modified version of the [demoDrawableText.m](htt
 
 The first block is establishing the function name with one input argument. In this example the delay argument is the amount of time the experiment will pause while the text is on screen.
 ```
-function demoDrawableText(delay)
+function moddedDrawableText(delay)
 ```
 If no argument is given when the function is called, the delay will default to 2 seconds.
 ```
