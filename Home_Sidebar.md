@@ -33,4 +33,6 @@ Tutorial Experiment
 
 [Part 1 - Displaying Text](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Building-a-sample-experiment-Part-1-Displaying-Text-on-Screen)
 
-[Part 2 Target to Mouse wiring](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Building-a-sample-experiment-Part-2---Target-to-Mouse-wiring)
+[Part 2 - Target to Mouse wiring](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Building-a-sample-experiment-Part-2---Target-to-Mouse-wiring)
+
+[Part 3 - User Computer Interaction](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Building-a-sample-experiment-Part-3-User-Computer-Interaction)
