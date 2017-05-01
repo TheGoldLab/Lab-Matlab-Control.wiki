@@ -25,3 +25,10 @@ The following are apart of Tower of Psych but do not belong to the topsFoundatio
 * [topsRegion](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsRegion.m)
 * 1. [topsRegionDemo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/demos/demoRegion.m)
 * [topsSpace](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsSpace.m)
+
+
+***
+
+Tutorial Experiment
+
+[Part 1 - Displaying Text](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Building-a-sample-experiment-Part-1-Displaying-Text-on-Screen)
