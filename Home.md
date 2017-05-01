@@ -5,3 +5,5 @@ If you're just getting started I recommend heading over to [Building a Sample Ex
 In the sidebar, an indented link means that particular class belongs to the class above it.
 
 [Tower of Psych - Table of Contents](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Tower-of-Psych-Table-of-Contents)
+
+[Snow Dots - Table of Contents](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Snow-Dots-Table-of-Contents)
