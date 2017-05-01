@@ -18,7 +18,6 @@ Tower of Psych
 * * *  [topsTreeNode](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsTreeNode.m)
 
 The following are apart of Tower of Psych but do not belong to the topsFoundation superclass.
-***
 
 * [topsDataFile](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsDataFile.m)
 * [topsDimension](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsDimension.m)
@@ -30,7 +29,7 @@ The following are apart of Tower of Psych but do not belong to the topsFoundatio
 ***
 
 Tutorial Experiment
-
+=======
 [Part 1 - Displaying Text](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Building-a-sample-experiment-Part-1-Displaying-Text-on-Screen)
 
 [Part 2 - Target to Mouse wiring](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Building-a-sample-experiment-Part-2---Target-to-Mouse-wiring)
