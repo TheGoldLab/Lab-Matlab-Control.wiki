@@ -1,3 +1,5 @@
+![Tower of Psych FlowChart](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/Tower%20Of%20Psych.png)
+
 Tower of Psych
 =======
 [topsFoundation](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsFoundation.m)
