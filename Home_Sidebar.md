@@ -13,7 +13,7 @@ Tower of Psych
 * *  [topsRunnableComposite](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsRunnableComposite.m)
 * * *  [topsTreeNode](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsTreeNode.m)
 
-The following are apart of Tower of Psych but do not belong to the topsFoundation superclass.
+The following classes are part of Tower of Psych but do not belong to the topsFoundation superclass.
 
 * [topsDataFile](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsDataFile.m)
 * [topsDimension](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsDimension.m)
