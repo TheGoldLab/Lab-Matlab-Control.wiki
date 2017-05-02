@@ -41,13 +41,8 @@ The following classes are part of Tower of Psych but do not belong to the topsFo
 
 [Drawable demos](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Drawable-Demos)
 
-### Playables
-[dotsPlayable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/playable/dotsPlayable.m)
-* [dotsPlayableFile](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/playable/dotsPlayableFile.m)
-* [dotsPlayableNote](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/playable/dotsPlayableNote.m)
-* [dotsPlayableTone](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/playable/dotsPlayableTone.m)
-
-[Playables demo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/demoPlayables.m)
+### [Playables](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/playable)
+* [Playables demo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/demoPlayables.m)
 
 ### Readables
 [dotsReadable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadable.m)
