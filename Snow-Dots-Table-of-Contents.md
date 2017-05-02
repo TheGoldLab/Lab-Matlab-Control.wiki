@@ -1,3 +1,5 @@
+![SnowDots-Drawables](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/SnowDots.png)
+
 Snow Dots
 =======
 ### Drawables
