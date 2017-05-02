@@ -1,4 +1,4 @@
-![SnowDots-Drawables](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/SnowDots.png)![Snow Dots Logo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/SnowdotsLogo.png)
+![Snow Dots Logo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/SnowdotsLogo.png)![SnowDots-Drawables](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/SnowDots.png)
 
 Snow Dots
 =======
