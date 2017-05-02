@@ -1,4 +1,4 @@
-Tower of Psych
+[Tower of Psych](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Tower-of-Psych-Table-of-Contents)
 =======
 [topsFoundation](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsFoundation.m)
 * [topsClassification](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/topsClassification.m)
