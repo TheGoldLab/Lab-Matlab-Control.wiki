@@ -1,4 +1,3 @@
-[[functions|function]]
 topsCallList is a list of functions to call as a batch. It expects functions to be "fevalable." It uses cell arrays that have function handles as the first element and a name for that call as the second element. This is based off of Matlab's built in feval function. For instance, 
 ```
 feval(@disp, 'hello')
