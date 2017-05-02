@@ -25,34 +25,13 @@ The following classes are part of Tower of Psych but do not belong to the topsFo
 
 [Snow Dots](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Snow-Dots-Table-of-Contents)
 =======
-### Drawables 
-
-[dotsDrawable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawable.m)
-* [dotsDrawableVertices](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableVertices.m)
-* * [dotsDrawableLines](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableLines.m)
-* * [dotsDrawableArcs](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableArcs.m)
-* * [dotsDrawableTargets](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableTargets.m)
-* * [dotsDrawableDotKinetogram](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableDotKinetogram.m)
-* * [dotsDrawableText](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableText.m)
-* * [dotsDrawableExplosion](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableExplosion.m)
-* [dotsDrawableTextures](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableTextures.m)
-* * [dotsDrawableImages](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableImages.m)
-* [dotsDrawableAnimator](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawable.m)
-
-[Drawable demos](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Drawable-Demos)
+### [Drawables](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/drawables) 
+* [Drawable demos](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Drawable-Demos)
 
 ### [Playables](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/playable)
 * [Playables demo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/demoPlayables.m)
 
-### Readables
-[dotsReadable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadable.m)
-* [dotsReadableEye](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableEye.m)
-* [dotsReadableEyeASL](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableEyeASL.m)
-* [dotsReadableEyeEyelink](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableEyeEyelink.m)
-* [dotsReadableHID](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHID.m)
-* [dotsReadableHIDGamepad](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDGamepad.m)
-* [dotsReadableHIDKeyboard](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDKeyboard.m)
-* [dotsReadableHIDMouse](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDMouse.m)
+### [Readables](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/dotsReadable)
 
 ### [Setting up the Screen](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Setting-up-the-Screen)
 
