@@ -23,7 +23,7 @@ The following classes are part of Tower of Psych but do not belong to the topsFo
 [Tower of Psych Demos](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Tower-of-Psych-Demos)
 ***
 
-Snow Dots
+[Snow Dots](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Snow-Dots-Table-of-Contents)
 =======
 ### Drawables
 
