@@ -1,4 +1,4 @@
-![Tower of Psych FlowChart](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/TowerofPsych.jpg)
+![Tower of Psych Logo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/TowerofPsychlogo.png)![Tower of Psych FlowChart](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/resources/TowerofPsych.png)
 
 Tower of Psych
 =======
