@@ -25,7 +25,7 @@ The following classes are part of Tower of Psych but do not belong to the topsFo
 
 [Snow Dots](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Snow-Dots-Table-of-Contents)
 =======
-### Drawables
+### Drawables 
 
 [dotsDrawable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawable.m)
 * [dotsDrawableVertices](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableVertices.m)
@@ -38,6 +38,8 @@ The following classes are part of Tower of Psych but do not belong to the topsFo
 * [dotsDrawableTextures](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableTextures.m)
 * * [dotsDrawableImages](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableImages.m)
 * [dotsDrawableAnimator](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawable.m)
+
+[drawable demos](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Drawable-Demos)
 
 ### Playables
 [dotsPlayable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/playable/dotsPlayable.m)
