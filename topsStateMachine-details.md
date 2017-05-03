@@ -55,7 +55,7 @@ The stateFields also have stateDefaults in their properties
 ```
 stateDefaults = {'', '', 0, {}, {}, {}, []};
 ```
-COMMON ERROR: If a particular state does not have an parameter for a stateField (e.g. no entry fevalable for the 'entry' stateField) , you MUST put in the stateDefault that corresponds to that stateField. A common error is to forget to add a cell bracket or 0 to a particular state, which will throw the whole code out of alignment and is sometimes difficult to spot when stateList get bigger. If you see this error: 
+COMMON ERROR: If a particular state does not have an parameter for a stateField (e.g. no entry fevalable for the 'entry' stateField) , you MUST put in the stateDefault that corresponds to that stateField. However, if a stateField does not exist for a stateMachine, the defaults will automatically be applied to that state (e.g. exit does not exist in the basic example above but there is no error message). A common error is to forget to add a cell bracket or 0 to a particular state, which will throw the whole code out of alignment and is sometimes difficult to spot when stateLists get bigger. If you see this error: 
 ```
 Error using vertcat
 Dimensions of matrices being concatenated are not consistent.
@@ -97,5 +97,18 @@ machine.run();
 function out = saysomething()
 out = input('','s');
 ```
+As you can see, there are a few new lines included in this example.
+First we added a function handle userinput that is calling the function saysomething()
+```
+userinput = {@saysomething};
+```
+In the stateList we have included the stateField 'input' and have added userinput into the appropriate field place, making sure to add empty brackets to the states 'second' and 'third.'
 
-more to come
+Finally we created the saysomething function.
+```
+function out = saysomething()
+out = input('','s');
+
+The function is simply asking for a user to enter in some text. The output is the variable out. This will then be displayed in the Command Window with the rest of the states. As mentioned above, if the output is a state name then the machine will transition to that next slide. You can try it yourself by entering 'third' (without quotation marks) when prompted. The state named 'second' will be skipped over.
+
+It's important to note that although the timeout stateField is set to 0.1 seconds, the machine will not transition until an input is entered. While this gives a greater ability to control the flow of an experiment, as an experiment script grows larger the timing of the script and various moving parts may get somewhat complicated. It's important to stay aware of how the script "flows" when run. 
