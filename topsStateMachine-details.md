@@ -1,0 +1,101 @@
+topsStateMachine is used for controlling the flow of an experiment using predefined states. It is a vital component for controlling your experiment. 
+
+Lets start by simply observing it's basic behavior. First let's add some fevalables. We will use the same ones as in topsCallList details.
+
+```
+function CPdemotopStateMachine
+```
+```
+hello = {@disp, 'Hello.'};
+pardon = {@disp, 'Pardon me?'};
+goodbye = {@disp, 'Goodbye.'};
+```
+Now we will create an object "machine" and set it to be equal to a topsStateMachine class. There is an optional string you can add, in this case it is 'traverse states', to help you keep track of what each StateMachine is doing. 
+```
+machine = topsStateMachine('traverse states');
+```
+Now we will create a stateList and add our various fevalables to this stateList. The row of our stateList is our stateFields, a brief explanation will follow the code with a more detailed explanation further down this page.
+```
+stateList = { ...
+    'name',     'entry', 'timeout',     'next'; ...
+    'first',    hello,      0.1,        'second'; ...
+    'second',	pardon,     0.1,        'third'; ...
+    'third',    goodbye,    0.1,        ''; ...
+    };
+```
+stateFields:
+* **name** is a unique name to identify the state.
+* **entry** is the fevalable cell array invoked when entering the state.
+* **timeout** is time that may elapse before transition to the next state.
+* **next** is the next state the machine will transition to.
+
+Next we will add the stateList to the machine object using
+>```
+>function addMultipleStates(self, statesInfo)
+>```
+ contained within topsStateMachine
+```
+machine.addMultipleStates(stateList);
+```
+Finally, we will add some code to run the machine and transition through it's states.
+```
+clc();
+machine.run();
+```
+Run your function.
+In your command window, you should see "Hello." "Pardon me?" and "Goodbye."
+
+***
+## stateFields
+topsStateMachine has a number of stateFields available for use. The information here can also be found in the properties section of topsStateMachine. 
+```
+stateFields = {'name', 'next', 'timeout','entry', 'input', 'exit', 'classification'};
+```
+The stateFields also have stateDefaults in their properties
+```
+stateDefaults = {'', '', 0, {}, {}, {}, []};
+```
+COMMON ERROR: If a particular state does not have an parameter for a stateField (e.g. no entry fevalable for the 'entry' stateField) , you MUST put in the stateDefault that corresponds to that stateField. A common error is to forget to add a cell bracket or 0 to a particular state, which will throw the whole code out of alignment and is sometimes difficult to spot when stateList get bigger. If you see this error: 
+```
+Error using vertcat
+Dimensions of matrices being concatenated are not consistent.
+Error in YourExperiment (line x)
+stateList = { ...
+```
+that is probably what has occurred.  
+***
+Now we will take a more in-depth look at the various stateFields. Examples will follow.
+* **name** is a unique name to identify the state.
+* **entry** is the fevalable cell array invoked when entering the state.
+* **timeout** is time that may elapse before transition to the next state.
+* **next** is the next state the machine will transition to.
+* **input** is input fevalable cell array invoked after entering the state, during each call to run.  If the returned value is the name of a state, transitions to that state immediately. 
+* **exit** is a fevalable cell array invokes when exiting the state
+* **classification** topsClassification object to query after entering the state, during each call to run.  If the returned output is the name of a state, transitions to that state immediately. topsClassification is another Tower of Psych class that deals with assigned spatial fields on the screen.
+
+### input Example
+```
+function CPdemoinputstate()
+
+hello = {@disp, 'Hello.'};
+pardon = {@disp, 'Pardon me?'};
+goodbye = {@disp, 'Goodbye.'};
+userinput = {@saysomething};
+
+machine = topsStateMachine('traverse states');
+stateList = { ...
+    'name',     'entry',	'timeout', 'input', 'next'; ...
+    'first',    hello       0.1,        userinput, 'second'; ...
+    'second',	pardon,     0.1,        {},  'third'; ...
+    'third',    goodbye,    0.1,        {}, ''; ...
+    };
+machine.addMultipleStates(stateList);
+
+clc();
+machine.run();
+
+function out = saysomething()
+out = input('','s');
+```
+
+more to come
