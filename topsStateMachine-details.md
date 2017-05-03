@@ -108,7 +108,7 @@ Finally we created the saysomething function.
 ```
 function out = saysomething()
 out = input('','s');
-
+```
 The function is simply asking for a user to enter in some text. The output is the variable out. This will then be displayed in the Command Window with the rest of the states. As mentioned above, if the output is a state name then the machine will transition to that next slide. You can try it yourself by entering 'third' (without quotation marks) when prompted. The state named 'second' will be skipped over.
 
 It's not always necessary to create a function handle for the stateFields that are looking for fevalables. If you delete userinput and just put in {@saysomething} the machine will handle itself the same way as before.
