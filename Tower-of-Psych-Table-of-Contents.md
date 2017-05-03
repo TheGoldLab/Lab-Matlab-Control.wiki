@@ -14,7 +14,7 @@ Tower of Psych
 * *  [topsConcurrent](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsConcurrent.m)
 * * *  [topsCallList Code](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsCallList.m) | [topsCallList Details](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/topsCallList-details)
 * * *  [topsEnsemble](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsEnsemble.m)
-* * *  [topsStateMachine](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsStateMachine.m)
+* * *  [topsStateMachine](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsStateMachine.m)|[details](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/topsStateMachine-details)
 * * * 1. [topsStatemachineDemo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/demos/demoStateMachine.m)
 * *  [topsRunnableComposite](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsRunnableComposite.m)
 * * *  [topsTreeNode](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsTreeNode.m)
