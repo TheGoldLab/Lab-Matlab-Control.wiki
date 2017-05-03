@@ -10,17 +10,20 @@ function CPdemoCallList()
 hello = {@disp, 'Hello.'};
 pardon = {@disp, 'Pardon me?'};
 goodbye = {@disp, 'Goodbye.'};
-functionhandletobecalled = {@disp, 'This is the fourth call.'};
+fevalabletobecalled = {@disp, 'This is the fourth call.'};
 ```
 The elements to the left of the equal sign are the function handles. The two elements to the right of the equal sign are 1) the function 2) the input argument.
 
 The Call List calls a bunch of functions as a batch. Lets create a topsCallList.
 ```
+function index = addCall(self, fevalable, name)
+```
+```
 calls = topsCallList('call functions');
 calls.addCall(hello, 'say hello');
 calls.addCall(pardon, 'say pardon');
 calls.addCall(goodbye, 'say goodbye');
-calls.addCall(functionhandletobecalled, 'This is the NAME of the fourth call');
+calls.addCall(fevalabletobecalled, 'This is the NAME of the fourth call');
 ```
 The input argument string is optional. It will help you organize better if you can quickly reference the general purpose of any particular call list. The call list will keep running if we don't set it to stop. One of the properties of topsCallList is alwaysRunning. We want to set this to false.
 
