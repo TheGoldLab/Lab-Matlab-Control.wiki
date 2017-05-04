@@ -112,9 +112,24 @@ out = input('','s');
 ```
 The function is simply asking for a user to enter in some text. The output is the variable out. This will then be displayed in the Command Window with the rest of the states. As mentioned above, if the output is a state name then the machine will transition to that next slide. You can try it yourself by entering 'third' (without quotation marks) when prompted. The state named 'second' will be skipped over.
 
-It's not always necessary to create a function handle for the stateFields that are looking for fevalables. If you delete userinput and just put in {@saysomething} the machine will handle itself the same way as before.
+It's not always necessary to create a function handle for the stateFields that are looking for fevalables. If you delete userinput from the 'first' state's 'input' stateField and replace it with {@saysomething} the machine will handle itself the same way as before.
 
 It's important to note that although the timeout stateField is set to 0.1 seconds, the machine will not transition until an input is entered. While this gives a greater ability to control the flow of an experiment, as an experiment script grows larger the timing of the script and various moving parts may get somewhat complicated. It's important to stay aware of how the script "flows" when run. 
 ***
 
-more to come
+# Additional methods of topsStateMachine
+
+##  addState(self, stateInfo)
+>function index = addState(self, stateInfo)
+
+This function allows you to add individual states to your StateMachine. You can add additional stateFields to this new state. If a stateField is omitted, but already exists within your stateMachine, a default value will be used. Add the following code anywhere after the machine.addMultipleStates(stateList) line of code
+
+```
+surprise.name = 'surprise';
+surprise.next = 'third';
+message = sprintf(' ---\n You found the secret state!\n ---');
+surprise.entry = {@disp, message}; %You can also add a function handle here like the other states.
+machine.addState(surprise);
+```
+
+Here we added a state with the name surprise. The stateField 'timeout' has not been included, so the default value of 0 will be used automatically. As nothing in the stateMachine currently points towards the 'surprise' state, running the stateMachine will not display the message. If you put the userinput handle into the 'input' stateField of any of the states you can enter in the name of the state 'surprise'(no quotations) and the stateMachine will transition to the new 'surprise' state. If you notice, we have surprise.next pointing to the 'third' state in your StateMachine. This means that upon completion the surprise state will transition to the 'third' state. If you leave this field with empty '' marks, the StateMachine will stop running after displaying the surprise message. 
