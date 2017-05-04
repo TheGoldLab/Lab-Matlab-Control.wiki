@@ -119,6 +119,28 @@ It's important to note that although the timeout stateField is set to 0.1 second
 
 # Additional methods of topsStateMachine
 
+The following function explanations and examples require the below code before running.
+```
+function CPdemoStateMachine()
+
+hello = {@disp, 'Hello.'};
+pardon = {@disp, 'Pardon me?'};
+goodbye = {@disp, 'Goodbye.'};
+userinput = {@saysomething};
+
+machine = topsStateMachine('traverse states');
+
+stateList = { ...
+    'name',     'entry',	'timeout', 'input', 'next'; ...
+    'first',    hello              0.1,        {}, 'second'; ...
+    'second',	pardon,            0.1,        {},  'third'; ...
+    'third',    goodbye,           0.1,        {},    ''; ...
+    };
+machine.addMultipleStates(stateList);
+clc();
+machine.run();
+```
+
 ##  function index = addState(self, stateInfo)
 
 This function allows you to add individual states to your StateMachine. You can add additional stateFields to this new state. If a stateField is omitted, but already exists within your stateMachine, a default value will be used. Add the following code anywhere after the machine.addMultipleStates(stateList) line of code
@@ -157,7 +179,7 @@ The syntax of the second argument should follow the same syntax as the larger st
 
 ##  function addSharedFevalableWithName(self, fevalable, name, when)
 
-This function allows you to add a fevalable that will be executed after either the 'entry' stateField or the 'exit' stateField for EVERY state. The structure of the input arguments are the fevalable (either a handle or a {@function, inputthefunctionneedstorun}), name for the fevalable, and when ('entry' or 'exit'). If a when argument is not given than the function will default to 'entry.' 
+This function allows you to add a fevalable that will be executed after either the 'entry' stateField or the 'exit' stateField for EVERY state. The structure of the input arguments are the fevalable (either a handle or a {@function, inputthefunctionneedstorun}), name for the fevalable, and when ('entry' or 'exit'). If a when argument is not given then the function will default to 'entry.' 
 
 The sample code below can be used to understand the function better.
 ```
@@ -178,3 +200,40 @@ machine.run();
 
 If you run this code you will be able to see when the machine stops and what has already executed while it waits for your inputs. Notice that we have created a new stateField 'exit' and have included the brackets for the states that do not have any arguments in this field. addSharedFevalableWithName will execute even if these stateFields did not "exist" (as they always exist, just with default properties) above. The addition of the 'exit' stateField and the @input entry in the second state is just so you can see first hand that it addSharedFevalalbeWithname executes after the 'exit' stateField. 
 
+## transitionFevalable
+
+The transitionFevalable will execute a fevalable in-between each state. This is similar to the sharedFevalable function above. We use the same code as above with a new line added before the creation of our stateList and a new function added at the end of our script. 
+```
+
+machine.transitionFevalable = {@transitioning}
+
+stateList = { ...
+    'name',     'entry',	'timeout', 'input', 'next' 'exit'; ...
+    'first',    hello       0.1,        {}, 'second', {}; ...
+    'second',	pardon,     0.1,        {},  'third', {}; ...
+    'third',    goodbye,    0.1,        {},    '',    {}; ...
+    };
+machine.addMultipleStates(stateList);
+
+clc();
+machine.run();
+
+function transitioning(transitionStates)
+disp(sprintf('Transitioning from %s to %s', ...
+    transitionStates(1).name, transitionStates(2).name));
+```
+The transitionFevalable is programmed to create a 1x2 structure array of information about the previous state and the next state. The first argument in our example, transitionStates, contains the information about the two states. We are accessing that information using built-in Matlab structure accessing syntax to get the name of the previous state and next state and displaying it in the command window. You can access any information about the states. In our case, only accessing string information (like name stateField or next stateField) will work. 
+
+Any other arguments in transitionFevalable will be passed to the function starting at the second place. For example we can have it add together an inputed number.
+
+Change machine.transitionFevalable to
+```
+machine.transitionFevalable = {@transitioning, inputanumber};
+
+After machine.run(); add the function
+```
+function out = inputanumber()
+out = input('');
+```
+and change the transition 
+more to come
