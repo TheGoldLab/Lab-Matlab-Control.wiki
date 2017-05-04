@@ -64,16 +64,17 @@ stateList = { ...
 ```
 that is probably what has occurred.  
 ***
+
 Now we will take a more in-depth look at the various stateFields.
 * **name** is a unique name to identify the state.
 * **entry** is the fevalable cell array invoked when entering the state.
 * **timeout** is time that may elapse before transition to the next state.
 * **next** is the next state the machine will transition to.
-* **input** is input fevalable cell array invoked after entering the state, during each call to run.  If the returned value is the name of a state, transitions to that state immediately. 
+* [**input**](#input-Example) is input fevalable cell array invoked after entering the state, during each call to run.  If the returned value is the name of a state, transitions to that state immediately. 
 * **exit** is a fevalable cell array invoked when exiting the state
 * **classification** topsClassification object to query after entering the state, during each call to run.  If the returned output is the name of a state, transitions to that state immediately. topsClassification is another Tower of Psych class that deals with assigned spatial fields on the screen.
 
-### input Example
+#### input Example
 ```
 function CPdemoinputstate()
 
