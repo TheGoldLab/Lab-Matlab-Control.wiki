@@ -157,3 +157,24 @@ The syntax of the second argument should follow the same syntax as the larger st
 
 ##  function addSharedFevalableWithName(self, fevalable, name, when)
 
+This function allows you to add a fevalable that will be executed after either the 'entry' stateField or the 'exit' stateField for EVERY state. The structure of the input arguments are the fevalable (either a handle or a {@function, inputthefunctionneedstorun}), name for the fevalable, and when ('entry' or 'exit'). If a when argument is not given than the function will default to 'entry.' 
+
+The sample code below can be used to understand the function better.
+```
+stateList = { ...
+    'name',     'entry',	'timeout', 'input', 'next' 'exit'; ...
+    'first',    hello       0.1,        {@input,'','s'}, 'second', {}; ...
+    'second',	pardon,     0.1,        {},  'third', {@input,'','s'}; ...
+    'third',    goodbye,    0.1,        {}, '', {}; ...
+    };
+machine.addMultipleStates(stateList);
+machine.addSharedFevalableWithName({@disp, 'I am executing after the entry stateField...'},'namestuff','entry');
+machine.addSharedFevalableWithName({@disp,'and I am executing after the exit stateField'},'othernamestuff','exit');
+
+clc();
+machine.run();
+```
+>if 's' is not included after @input, Matlab expects numeric input and text will throw up an error
+
+If you run this code you will be able to see when the machine stops and what has already executed while it waits for your inputs. Notice that we have created a new stateField 'exit' and have included the brackets for the states that do not have any arguments in this field. addSharedFevalableWithName will execute even if these stateFields did not "exist" (as they always exist, just with default properties) above. The addition of the 'exit' stateField and the @input entry in the second state is just so you can see first hand that it addSharedFevalalbeWithname executes after the 'exit' stateField. 
+
