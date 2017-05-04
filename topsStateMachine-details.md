@@ -119,8 +119,7 @@ It's important to note that although the timeout stateField is set to 0.1 second
 
 # Additional methods of topsStateMachine
 
-##  addState(self, stateInfo)
->function index = addState(self, stateInfo)
+##  function index = addState(self, stateInfo)
 
 This function allows you to add individual states to your StateMachine. You can add additional stateFields to this new state. If a stateField is omitted, but already exists within your stateMachine, a default value will be used. Add the following code anywhere after the machine.addMultipleStates(stateList) line of code
 
@@ -132,4 +131,29 @@ surprise.entry = {@disp, message}; %You can also add a function handle here like
 machine.addState(surprise);
 ```
 
-Here we added a state with the name surprise. The stateField 'timeout' has not been included, so the default value of 0 will be used automatically. As nothing in the stateMachine currently points towards the 'surprise' state, running the stateMachine will not display the message. If you put the userinput handle into the 'input' stateField of any of the states you can enter in the name of the state 'surprise'(no quotations) and the stateMachine will transition to the new 'surprise' state. If you notice, we have surprise.next pointing to the 'third' state in your StateMachine. This means that upon completion the surprise state will transition to the 'third' state. If you leave this field with empty '' marks, the StateMachine will stop running after displaying the surprise message. 
+Here we added a state with the name surprise. The stateField 'timeout' has not been included, so the default value of 0 will be used automatically. As nothing in the stateMachine currently points towards the 'surprise' state, running the stateMachine will not display the message. If you put the userinput handle into the 'input' stateField of any of the states you can enter in the name of the state 'surprise'(no quotations) and the stateMachine will transition to the new 'surprise' state. If you notice, we have surprise.next pointing to the 'third' state in your StateMachine. This means that upon completion the 'surprise' state will transition to the 'third' state. If you leave this field with empty '' marks, the StateMachine will stop running after displaying the surprise message. 
+
+## function index = editStateByName(self, stateName, varargin)
+
+This function allows you to edit the stateField parameters of a given state. The first input argument stateName is asking for the name of the state you want to edit. Using our previous machine, it could 'first','second',or 'third'. Be sure to INCLUDE the quotations marks when entering in the stateName. The second input argument allows for a variable amount of arguments to be included. It is looking for arguments that will alter the states stateField properties. The format it is looking for is (stateField, newvalueofstateField). So for example we add a new state to our stateList the "normal" way. You can use the code below.  
+```
+stateList = { ...
+    'name',     'entry',	'timeout', 'input', 'next'; ...
+    'first',    hello       0.1,        {}, 'addition'; ...
+    'addition', {}          0.1,        {}, 'second'; ...
+    'second',	pardon,     0.1,        {},  'third'; ...
+    'third',    goodbye,    0.1,        {}, ''; ...
+    };
+```
+We added an 'addition' state to our stateList. It currently does nothing besides add a small 0.1 second delay. Now let us use the editStateByName function.
+```
+machine.editStateByName('addition', 'timeout',5)
+```
+If you add that code anywhere before the machine runs, it should work. What you will see is that there is now a 5.1 ('first' states timeout value + additions new timeout value) second delay between displaying the 'first' states message and the 'second' states message. For clarity, we will add a second change to our addition state.
+```
+machine.editStateByName('addition', 'timeout',5,'next','third')
+```
+The syntax of the second argument should follow the same syntax as the larger stateList. In this case, the 'addition' state is now pointing to the 'third' state as the state the StateMachine will transition to.
+
+##  function addSharedFevalableWithName(self, fevalable, name, when)
+
