@@ -52,18 +52,18 @@ and run your script, you should see the same text display as before.
 # Additional Methods of topsCallList
 topsCallList has a few other methods built into it's script to help manipulate your function calls. For instance, you may want to go through your call list but EXCLUDE a certain call from being called. In this case you would use the 
 ***
-```
-function setActiveByName(self, isActive, name)
-```
+
+## function setActiveByName(self, isActive, name)
+
 isActive takes a true or false as an input and name is looking for the name of your call. Let see an example:
 ```
 calls.setActiveByName(false,'say goodbye');
 ```
 If you paste that line into your code before any run command you should see the same Command Window display as before except the line "Goodbye" should not appear.
 ***
-```
-function result = callByName(self, name, isActive)
-```
+
+## function result = callByName(self, name, isActive)
+
 This function will invoke a call, whether it is active or not. name is looking for the name of your call and isActive is setting the call to an active or inactive state AFTER it has been run with this function. callByName will cause the call to runBriefly when used, so you do not necessarily need to add run() or runBriefly() when setting up this function. First we will use callByName to invoke one call in our list.
 ```
 calls.callByName('say goodbye')
