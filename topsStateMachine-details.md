@@ -229,11 +229,17 @@ Any other arguments in transitionFevalable will be passed to the function starti
 Change machine.transitionFevalable to
 ```
 machine.transitionFevalable = {@transitioning, inputanumber};
-
+```
 After machine.run(); add the function
 ```
 function out = inputanumber()
 out = input('');
 ```
-and change the transition 
-more to come
+and change the transitioning function to
+```
+function transitioning(transitionstates, out)
+disp(sprintf('Transitioning from %s to %s', ...
+    transitionstates(1).name, transitionstates(2).name))
+summednumber = out + out
+```
+If you run the code with the new additions,  you'll see that you are asked for some input before the first state appears. The code will just take that input, sum it with itself, and display it between each state transition. 
