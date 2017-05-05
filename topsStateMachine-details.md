@@ -14,7 +14,7 @@ Now we will create an object "machine" and set it to be equal to a topsStateMach
 ```
 machine = topsStateMachine('traverse states');
 ```
-Now we will create a stateList and add our various fevalables to this stateList. The row of our stateList is our stateFields, a brief explanation will follow the code with a more detailed explanation further down this page.
+Now we will create a stateList and add our various fevalables to this stateList. The top row of our stateList is our stateFields, a brief explanation will follow the code with a more detailed explanation further down this page.
 ```
 stateList = { ...
     'name',     'entry', 'timeout',     'next'; ...
