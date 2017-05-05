@@ -17,6 +17,7 @@ Tower of Psych
 * * *  [topsStateMachine](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsStateMachine.m)|[details](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/topsStateMachine-details)
 * * * 1. [topsStatemachineDemo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/demos/demoStateMachine.m)
 * *  [topsRunnableComposite](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsRunnableComposite.m)
+* * * [topsConcurrentComposite](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsConcurrentComposite.m)
 * * *  [topsTreeNode](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/tower-of-psych/foundation/runnable/topsTreeNode.m)
 
 The following classes are part of Tower of Psych but do not belong to the topsFoundation superclass.
