@@ -44,7 +44,7 @@ What you should see is a small black rectangle appear on screen for 2 seconds. T
 ### windowFrameRate;
 The refresh rate for the current screen as measured in Hz. The screen refreshes this many times in a second. This number will almost always be either 59,60, or 144.
 
-### pixelsPerDegree        % approximate conversion factor for the current display
+### pixelsPerDegree
 * Approximate conversation factor for the current display. This number is relevant to the display distance in setting up where exactly the visual images will appear on screen in relation to a subjects eye. There is more to it, but that is beyond the scope of this wiki page.
 
 ### foregroundColor        
