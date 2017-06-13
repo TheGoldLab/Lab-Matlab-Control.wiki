@@ -73,9 +73,9 @@ dotsTheScreen.openWindow;
 ```
 We will create a while loop and run it for 20 seconds using our variable a (standing in for toc since toc will always display the elapsed time in the command window if it's used alone)
 ```
-while a <=20
+while timekeeper <=20
 ```
-Now we will tell Matlab to constantly to continually draw a new frame for our drawable text object "letter".
+Now we will tell Matlab to continually draw a new frame for our drawable text object "letter".
 ```
 
 dotsDrawable.drawFrame({letter}, false);
