@@ -120,3 +120,4 @@ a = toc;
 end
 dotsTheScreen.closeWindow;
 ```
+To reiterate, the purpose of this demo was to give a simple demonstration of how to define, read, and display user input events while showcasing some of the tools of SnowDots. Collecting user input, displaying it, and having it influence the course of an experiment would require additional set-up. 
