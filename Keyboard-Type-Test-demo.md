@@ -39,7 +39,7 @@ dotsTheScreen.closeWindow;
 
 We use tic to begin timing our script. We define timekeeper and set it to 0. timekeeper will be set to toc and will be used to end our script. 
 
-First we will create a variable and set equal to our dotsReadableHIDKeyboard class
+First we will create a variable and set it equal to our dotsReadableHIDKeyboard class
 ```
 kb = dotsReadableHIDKeyboard();
 ```
