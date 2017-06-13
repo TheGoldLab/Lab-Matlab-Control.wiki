@@ -1,11 +1,11 @@
-The demo below is short example of to define Keyboard input events and allow you to type directly onto the SnowDots drawing Screen. 
+The purpose of this demo is to give a simple demonstration of how to define, read, and display user keyboard events while showcasing some of the tools of SnowDots.
 ```
 function typetest
 clc;
 clear all;
 
 tic;
-a = 0;
+timekeeper = 0;
 kb = dotsReadableHIDKeyboard();
 IDs = kb.getComponentIDs();
     for ii = 1:numel(IDs)
@@ -32,13 +32,12 @@ while a <= 20
         letter.x = 0;
         letter.string = '';
     end
-    a = toc;
+    timekeeper = toc;
 end
 dotsTheScreen.closeWindow; 
 ```
 
-The first few lines are simply clearing the screen and any saved variables.
-Next we use start tic to begin timing our functions. We set define a and set it to 0. a will be set to toc and serves as the end time of our function.  
+We use tic to begin timing our script. We define timekeeper and set it to 0. timekeeper will be set to toc and will be used to end our script. 
 
 First we will create a variable and set equal to our dotsReadableHIDKeyboard class
 ```
@@ -113,10 +112,10 @@ The next two If statements are simply shifting the y position of the letter vari
     end
 ```
 
-The last three lines of code will set the variable a to toc, end our while loop, and close our drawing screen.
+The last three lines of code will set the variable timekeeper to toc, end our while loop, and close our drawing screen.
 
 ```
-a = toc;
+timekeeper = toc;
 end
 dotsTheScreen.closeWindow;
 ```
