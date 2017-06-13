@@ -4,7 +4,7 @@
 * * [dotsDrawableLines](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableLines.m)
 * * [dotsDrawableArcs](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableArcs.m)
 * * [dotsDrawableTargets](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableTargets.m)
-* *[dotsDrawableDotKinetogram](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableDotKinetogram.m)
+* * [dotsDrawableDotKinetogram](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableDotKinetogram.m)
 * * [dotsDrawableText](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableText.m)
 * * [dotsDrawableExplosion](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableExplosion.m)
 * [dotsDrawableTextures](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/drawable/dotsDrawableTextures.m)
