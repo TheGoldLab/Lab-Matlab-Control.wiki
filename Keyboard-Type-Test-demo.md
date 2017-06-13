@@ -88,7 +88,7 @@ We will then use the getNextEvent function of dotsReadable to get the next event
 ```
 name = kb.getNextEvent()
 ```
-Now that we have our events defined and a process set up for reading our inputs we want the screen to display only the key we press and move to the next position. We can do this using a If end statement. 
+Now that we have our events defined and a process set up for reading our inputs we want the screen to display only the key we press and move to the next position. We can do this using an If statement. 
 ```
     if strmatch('Keyboard',name)  & (length(name) == 9)
         letter.string = name(9);
@@ -99,7 +99,7 @@ strmatch is looking to see if any of the strings within the first argument 'Keyb
 
  The name output argument of kb.getNextEvent returns values such as "KeyboardC" or "KeyboardReturnOrEnter". All of the letter inputs will have a length of only 9 characters. We are making sure we have an input with the correct length and then setting the string of our letter drawable text object to the 9th character within the name output argument. This corresponds to the letter pressed on the keyboard. The final statement of this if-end is increasing the x position of our letter drawable text object further to the right so that the letters don't completely overlap.
 
-The next two if-end statements are simply shifting the y position of the letter variable so that we can move up or down a line. As you can see, we are using strcmp to make sure we get an exact match with our name variable. Additionally, there is no more need for any sort of length discrimination. Finally, it is important to note that letter.string is being set to an empty string ('') so that the previously typed letter does not appear again when Enter or LeftShift is pressed. 
+The next two If statements are simply shifting the y position of the letter variable so that we can move up or down a line. As you can see, we are using strcmp to make sure we get an exact match with our name variable. Additionally, there is no more need for any sort of length discrimination. Finally, it is important to note that letter.string is being set to an empty string ('') so that the previously typed letter does not appear again when Enter or LeftShift is pressed. 
 ```
     if strcmp('KeyboardReturnOrEnter',name)
         letter.y = letter.y + -2;
