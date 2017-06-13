@@ -156,7 +156,7 @@ sc.gammaTableToMatFile('Users/Matlab/blah/')
 
 
 ### function gammaTableFromMatFile(self, fileWithPath)
-Loads gamma-correction data from a .mat file into stimulusGammaTable. If check out your current gamma file it should probably be something to the effect of dots_computername_gammaTable.mat. If you use the command
+Loads gamma-correction data from a .mat file into stimulusGammaTable. If you check out your current gamma file it should probably be something to the effect of dots_computername_gammaTable.mat. If you use the command
 ```
 sc.gammaTableFromMatFile('User/Matlab/blah/');
 sc
