@@ -33,6 +33,7 @@ The following classes are part of Tower of Psych but do not belong to the topsFo
 * [Playables demo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/demoPlayables.m)
 
 ### [Readables](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/dotsReadable)
+* [Keyboard Demo](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Keyboard-Type-Test-demo)
 
 ### [Setting up the Screen](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Setting-up-the-Screen)
 
