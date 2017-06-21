@@ -32,6 +32,8 @@ Snow Dots
 * [dotsReadableHIDKeyboard](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDKeyboard.m)
 * [dotsReadableHIDMouse](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDMouse.m)
 
+* [Keyboard Demo](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Keyboard-Type-Test-demo)
+
 ### Setting up the Screen
 [dotsAllSingletonObjects](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/singleton/dotsAllSingletonObjects.m)
 
