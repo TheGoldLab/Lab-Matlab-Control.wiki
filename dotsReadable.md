@@ -7,3 +7,7 @@
 * [dotsReadableHIDGamepad](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDGamepad.m)
 * [dotsReadableHIDKeyboard](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDKeyboard.m)
 * [dotsReadableHIDMouse](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableHIDMouse.m)
+
+Demos
+
+* [Keyboard Demo](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Keyboard-Type-Test-demo)
