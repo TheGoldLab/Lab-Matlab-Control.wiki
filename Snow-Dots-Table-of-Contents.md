@@ -22,6 +22,7 @@ Snow Dots
 * [dotsPlayableNote](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/playable/dotsPlayableNote.m)
 * [dotsPlayableTone](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/playable/dotsPlayableTone.m)
 
+[Playing a sound with dotsPlayable Tone File Note](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Playing-a-sound-with-dotsPlayable-Tone-File-Note)
 ### Readables
 [dotsReadable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadable.m)
 * [dotsReadableEye](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableEye.m)
