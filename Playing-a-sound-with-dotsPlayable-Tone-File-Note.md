@@ -4,7 +4,7 @@ A user is not expected to create a dotsPlayable object by itself but to use one 
 
 The Playables demo has a pretty good sample of the individual features that can be adjusted. However, some properties are not automatically defined so a user will need to input some properties values before a sound can play. 
 
-Lets start with creating a simply tone. 
+Lets start with creating a simple tone. 
 
 ```
 toney = dotsPlayableTone
@@ -51,13 +51,13 @@ Finally we can play the sound itself.
 ```
 toney.mayPlayNow;
 ```
-You should hear a 1 second long tone that sounds like....a tone.
+You should hear a 1 second long tone that sounds like....a tone. We can continually play the sound using mayPlayNow without having to also call prepareToPlay, but any changes made to the audio properties of the tone will not be reflected in the tone until prepareToPlay is called again. 
 
 ## dotsPlayable Properties 
 
-isAudible- These is a true or false that will mute or unmute a sound when it is called to be played. The functions unMute and mute are shorthand functions to set isAudible to true or false respectively. The default value of isAudible is true.
+isAudible- True or false property that will mute or unmute a sound when it is called to be played. The functions unMute and mute are shorthand functions to set isAudible to true or false respectively. The default value of isAudible is true.
 
-intensity- Essentially how loud the sound is. It's the scale factor to apply to the waveform during playback. If you look into the sub-class sound scripts, you can see during the prepareToPlay how intensity is used to adjust the waveform. The default is 1, and a bit loud actually.
+intensity- The default is 1. Essentially how loud the sound is. It's the scale factor to apply to the waveform during playback. If you look into the sub-class sound scripts, you can see during the prepareToPlay how intensity is used to adjust the waveform. 
 
 sampleFrequency- The frequency in Hz of sound samples stored in the waveform. Altering the frequency property in dotsPlayableTone is what you will need to do to actually change the frequency of your tone.
 
@@ -82,3 +82,16 @@ coiny.mayPlayNow;
 ```
 
 isBlocking - Whether to play synchronously (true) or asynchronously. Using isBlocking = false can lead to errors because Matlab's audio player class is limited. 
+
+## dotsPlayableNote Properties 
+
+dotsPlayableNote is constructed using the Psychtoolbox audio player but can be used the same as the other sound functions. The difference between dotsPlayableTone and Note is that dotsPlayableNote uses an amplitude-envelop concept that causes the tone to smoothly come on and off, unlike the more abrupt onset and offset of dotsPlayableTone.
+
+frequency- The frequency of the dotsPlayableNote can be adjusted to raise or lower the tone
+
+waitTime- Default at 0. waitTime is simply the time, measured in second, that it takes the sound to come on.
+
+ampenv- This is the amplitude envelope. The class will automatically create the envelop for the tone.
+
+noise- Default at 0. The noise is a static-esq noise that plays simultaneously with the created tone. The higher the value the higher the static noise that plays along with the tone. 
+
