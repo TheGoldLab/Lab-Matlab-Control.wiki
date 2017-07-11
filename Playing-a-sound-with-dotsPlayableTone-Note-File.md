@@ -24,6 +24,61 @@ toney =
            duration: []
          soundsPath: '~'
            waveform: []
+               side: ''
        lastPlayTime: []
 ```
-However, there are a few steps before a tone will be played. 
+However, there are a few steps before a tone will be played. A user must set the frequency and duration before a tone can be played. The tone MUST be prepared before it can be played as well. If you do not set these properties you will probably see an error like this. 
+```
+Error using  .* 
+Matrix dimensions must agree.
+
+Error in linspace (line 31)
+        y = d1 + (0:n1).*(d2 - d1)/n1;
+
+Error in dotsPlayableTone/prepareToPlay (line 25)
+            rads = linspace(0, nCycles*2*pi, nSamples);
+```
+These properties can be set just like any other snow dots class object.
+```
+toney.frequency = 500;
+toney.duration = 1;
+```
+We can then tell dotsPlayableTone to compute the waveform to play based on the parameters given. 
+```
+toney.prepareToPlay;
+```
+Finally we can play the sound itself.
+```
+toney.mayPlayNow;
+```
+You should hear a 1 second long tone that sounds like....a tone.
+
+## dotsPlayable Properties 
+
+isAudible- These is a true or false that will mute or unmute a sound when it is called to be played. The functions unMute and mute are shorthand functions to set isAudible to true or false respectively. The default value of isAudible is true.
+
+intensity- Essentially how loud the sound is. It's the scale factor to apply to the waveform during playback. If you look into the sub-class sound scripts, you can see during the prepareToPlay how intensity is used to adjust the waveform. The default is 1, and a bit loud actually.
+
+sampleFrequency- The frequency in Hz of sound samples stored in the waveform. Altering the frequency property in dotsPlayableTone is what you will need to do to actually change the frequency of your tone.
+
+bitsPerSample- bit-depth of each sound sample in waveform. The bit-depth can alter the audio data type. The Matlab [Read Audio File](https://www.mathworks.com/help/matlab/ref/audioread.html) page may be worth looking at if you are really need to adjust this property. 
+
+duration- The duration of the sound to play. 
+
+soundsPath- This is the system path to locate the sound files used with a dotsPlayableFile object. 
+
+waveform- The waveform is actual value of sound samples to be played back.
+
+side- If a sound should only play on the left side or right side of a set of speakers/headphones. It expects either an empty-string (default) for playback in both ears or a string argument of 'left' or 'right'.  
+
+## dotsPlayableFile Properties
+
+fileName- The only extra step to read and play back an audio file is simply making sure the file is within your Matlab path and that you enter the name in correctly. If you have the resources downloaded from this git repo, than you should have Coin.wav in your files somewhere. You can simply enter
+```
+coiny = dotsPlayableFile;
+coiny.fileName = 'Coin.wav';
+coiny.prepareToPlay;
+coiny.mayPlayNow;
+```
+
+isBlocking - Whether to play synchronously (true) or asynchronously. Using isBlocking = false can lead to errors because Matlab's audio player class is limited. 
