@@ -12,4 +12,6 @@ Attached are some links to the relevant forms and information needed for running
 
 * [Foreign Nation Information Form](http://www.finance.upenn.edu/forms/fniform.pdf)
 
+* [1042S Form](https://www.irs.gov/pub/irs-pdf/f1042s.pdf)
+
 [Greenphire Card General Information ](http://www.finance.upenn.edu/comptroller/accts_payable/Greenphire/)
