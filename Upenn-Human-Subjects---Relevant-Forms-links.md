@@ -10,7 +10,7 @@ Attached are some links to the relevant forms and information needed for running
 
 * [W-9 Tax form](https://www.irs.gov/pub/irs-pdf/fw9.pdf)
 
-* [Foreign Nation Information Form](http://www.finance.upenn.edu/forms/fniform.pdf)
+* [Foreign National Information Form](http://www.finance.upenn.edu/forms/fniform.pdf)
 
 * [1042S Form](https://www.irs.gov/pub/irs-pdf/f1042s.pdf)
 
