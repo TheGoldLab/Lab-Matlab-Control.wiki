@@ -14,7 +14,7 @@ IDs = kb.getComponentIDs();
 kb.isAutoRead = true;
 letter = dotsDrawableText;
 dotsTheScreen.openWindow;
-while a <= 20    
+while timekeeper <= 20    
     dotsDrawable.drawFrame({letter}, false);
     name = kb.getNextEvent();
     
