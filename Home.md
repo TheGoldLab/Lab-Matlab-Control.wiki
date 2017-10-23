@@ -11,4 +11,4 @@ In the sidebar, an indented link means that particular class belongs to the clas
 --------------
 [Forms and Information for Running Human Subjects at Upenn](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Upenn-Human-Subjects---Relevant-Forms-links)
 
-[Eyelink 100 User Manual](http://sr-research.jp/support/EyeLink%201000%20User%20Manual%201.5.0.pdf)
+[Eyelink 1000 User Manual](http://sr-research.jp/support/EyeLink%201000%20User%20Manual%201.5.0.pdf)
