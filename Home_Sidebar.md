@@ -51,6 +51,4 @@ Tutorial Experiment
 
 ***
 
-Google Code Wiki Archives
-
 [Google Code Wiki](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Google-Code-Wiki)
