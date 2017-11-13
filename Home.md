@@ -14,3 +14,6 @@ In the sidebar, an indented link means that particular class belongs to the clas
 [Eyelink User Manual](http://sr-research.jp/support/EyeLink%201000%20User%20Manual%201.5.0.pdf)
 
 [Eyelink Installation Manual](http://godzilla.kennedykrieger.org/fmri/EyeLink1000PlusInstallationGuide1.0.pdf)
+
+--------------
+[Old Google Code Archive wiki](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Google-Code-Wiki)
