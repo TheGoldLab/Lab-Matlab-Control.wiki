@@ -1,6 +1,6 @@
 Following on my exploration about USB timing in general (USBTimingBreadcrumbs), I did some tests with the 1208FS digital IO device from Measurement Computing. These are aimed at characterizing the 1208FS itself, as well as putting mexHID through some paces with a full speed, proprietary device.
 
-The tests are in a folder called MCCSandbox/. It lives in the Snow Dots repository along with the mexHID code. If you have Snow Dots installed already, you already have the test script in the mex/mexHID subfolder folder. If not, you can check it out here: svn checkout http://snow-dots.googlecode.com/svn/trunk/mex/mexHID/ mexHID-USBTiming
+The tests are in a folder called MCCSandbox/. It lives in the Snow Dots repository along with the mexHID code. If you have Snow Dots installed already, you already have the test script in the mex/mexHID subfolder folder.
 
 So far I've done some tests with the digital inputs and outputs. Later I plan to work with the analog inputs, too.
 
