@@ -1,3 +1,5 @@
+This is the old Google Code wiki written by Ben Heasly while Snow Dots and Tower of Psych were still in development. Note that most of the links within the individual wiki pages will no longer work as the Google Code Project Hosting Service is now defunct. 
+
 [219APIChanges](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/219APIChanges)
 
 [262ConcurrencyAndSynchrony](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/262ConcurrencyAndSynchrony)
