@@ -40,3 +40,13 @@ outerObj.method(args{:});
 Both objects must be in the ensemble for this method to work.
 
 ## function setObjectProperty(self, property, value, index)
+Sets the value of a property at for the object at the specified `index`.
+
+## function value = getObjectProperty(self, property, index)
+Retrieves the value of a property for an object at the specified index.
+
+## function result = callObjectMethod(self, method, args, index, isCell)
+Calls a common method among all the objects in the ensemble using the `args` as inputs if provided. `Index` can be used to specify which objects to all the method on and `isCell` specifies whether the inputs should be encapsulated in a cell array.
+
+## function index = automateObjectMethod(self, name, method, args, index, isCell, isActive)
+This sets up a `method` to be automatically called when `run()` or `runBriefly()` is invoked on the ensemble. `isCell` tells function to pass all the arguments in one cell array to the method. If `isActive` is set to false, this named function call will be ignored when `run()` or `runBriefly()` is called.
