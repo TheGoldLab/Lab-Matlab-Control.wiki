@@ -50,8 +50,8 @@ dOut
 * [dotsDOut1208FS](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/dOut/dotsDOut1208FS.m)
 
 ensemble
-* [dotsClientEnsemble](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/ensemble/dotsClientEnsemble.m)
-* [dotsEnsembleServer](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/ensemble/dotsEnsembleServer.m)
+* [dotsClientEnsemble](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/ensemble/dotsClientEnsemble.m) | [[Details|dotsClientEnsemble details]]
+* [dotsEnsembleServer](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/ensemble/dotsEnsembleServer.m) | [[Details|dotsEnsembleServer details]]
 * [dotsEnsembleUtilities](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/ensemble/dotsEnsembleUtilities.m)
 
 socket
