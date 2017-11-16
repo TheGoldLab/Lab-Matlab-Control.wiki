@@ -1,4 +1,4 @@
-dotsEnsembleServer (server) pairs with [[dotsClientEnsemble|dotsClientEnsemble details]] (client) to enable communication between multiple machines. This class mimics the topsEnsemble object and receives commands and data from the client. This class must be running **BEFORE** instantiating any clients. In order to instantiate this class, run the following
+dotsEnsembleServer (server) pairs with [[dotsClientEnsemble|dotsClientEnsemble details]] (client) to enable communication between multiple machines. This class mimics the [[topsEnsemble|topsEnsemble details]] object and receives commands and data from the client. This class must be running **BEFORE** instantiating any clients. In order to instantiate this class, run the following
 
 ```
 myEnsembleServer = dotsEnsembleServer('127.0.0.1',30000,'127.0.0.1',30001);
