@@ -7,3 +7,15 @@ Initializing a topsEnsemble is straightforward as follows
 myTopsEnsemble = topsEnsemble();
 ```
 
+Objects can be added using the `addObjects()` method. Once  you have added your objects to the ensemble, you can automate object methods so that they will run automatically. Afterwards, calling the `run()` or `runBriefly()` function of topsEnsemble will automatically run such methods. See below for an example.
+
+```
+myObject = myObjectClass();
+myTopsEnsemble.addObject(myObject);
+myTopsEnsemble.automateObjectMethod('myMethod', @myObjectClass.method, {}, [], false);
+myTopsEnsemble.run();
+```
+Note that in the example above `myObject.method` is a static method. Non-static methods do not need (and will not work with) a function handle including the object class. Instead, using `@method` will suffice due to the way Matlab methods work.
+
+Below are details on various functions in topsEnsemble that may be useful.
+# Functions
