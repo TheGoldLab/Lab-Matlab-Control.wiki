@@ -31,9 +31,11 @@ dotsReadable provides utilities for defining, detecting, and enqueueing events o
 
 Once defined, events are detected automatically during read() and can be read out sequentially from getNextEvent().  Event dectection relies heavily on the dotsReadable data format and ID indexes.
 
-## Classes
-
+## Source Code
 * [dotsReadable](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadable.m)
+
+## Subclasses
+
 * [dotsReadableEye](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableEye.m)
 * [dotsReadableEyeASL](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableEyeASL.m)
 * [dotsReadableEyeEyelink](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/classes/readable/dotsReadableEyeEyelink.m)
