@@ -34,6 +34,7 @@ The following classes are part of Tower of Psych but do not belong to the topsFo
 * [Playing a sound with dotsPlayable Tone File Note](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Playing-a-sound-with-dotsPlayable-Tone-File-Note)
 ### [Readables](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/dotsReadable)
 * [Keyboard Demo](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Keyboard-Type-Test-demo)
+* [PupilLabs Demo](https://github.com/TheGoldLab/Lab-Matlab-Control/blob/master/snow-dots/demos/readable/demoReadableEyePupilLabs.m)
 
 ### [Setting up the Screen](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki/Setting-up-the-Screen)
 
