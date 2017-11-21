@@ -25,5 +25,5 @@ pyversion('/usr/local/opt/python3/bin/python3.6');
 
 You can check to make sure this worked by running just the `pyversion` command without any inputs.
 
-Once you have completed these steps, you are ready to use PupilLabs and the SnowDots object! Check out the demo scripts and descriptions in the [WIKI](https://github.com/TheGoldLab/Lab-Matlab-Control/wiki) for more information on how to use the class.
+Once you have completed these steps, you are ready to use PupilLabs and the SnowDots object! Check out the demo scripts and descriptions in the WIKI for more information on how to use the class.
 
