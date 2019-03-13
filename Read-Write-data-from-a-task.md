@@ -11,3 +11,7 @@ Once the above is done, you may run your experiment as many times as you wish. E
 We describe below how to read this data, post hoc.
 
 # Read data
+To read the fictitious example data dumped from the previous section, we can use the following code:
+```
+[topNode, FIRA] = topsTreeNodeTopNode.loadRawData('myXpt', '2019_03_13_21_54');
+```
