@@ -1,4 +1,4 @@
-# Welcome to the Lab-Matlab-Control wiki!
+# Welcome to the Lab_Matlab_Control wiki!
 
 Our [FAQ](https://github.com/TheGoldLab/Lab_Matlab_Control/wiki/FAQ) is recent. For the rest, we are trying to clean up the info.
 
