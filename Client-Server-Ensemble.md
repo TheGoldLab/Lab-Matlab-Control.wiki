@@ -1,3 +1,4 @@
+# TO BE REVISED...
 Snow Dots can span multiple Matlab instances, using a client-server model. All client-server communications pass through ensembles, which group objects together, access properties, and call methods and functions.
 
 **Client vs. Server**
